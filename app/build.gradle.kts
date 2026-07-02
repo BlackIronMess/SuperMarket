@@ -2,7 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
-    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.android) //Workaround
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt)
 }
@@ -63,6 +63,9 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+
+    //Icons
+    implementation(libs.androidx.compose.material.icons.extended)
 
     //Images
     implementation(libs.coil.compose)
